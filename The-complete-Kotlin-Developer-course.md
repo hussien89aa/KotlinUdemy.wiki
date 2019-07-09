@@ -1,7 +1,27 @@
-## Snapped code for The complete Kotlin Developer course  PlayList in Udemy, check the videos Tutorial  [here](https://www.udemy.com/the-complete-kotlin-developer-course/?couponCode=UDMEYGITHUB)
+# The complete Android Kotlin Developer course 
 
-## In this course you will learn
-Learn how to make online games, and apps for Android O, like Pokémon , twitter,Tic Tac Toe, and notepad using Kotlin
+### In this course you will learn how to make 17 online games, and apps for Android, using Kotlin. Enroll using a [ 95% discount coupon](https://www.udemy.com/the-complete-kotlin-developer-course/?couponCode=UDMEYGITHUB). 
+
+Bellow, list of open source Apps that we build in tutorial
+
+- [Find My Age  App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/FindMyAge).
+- [Tic Tac Toe Local App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/TicTacToy%20Game/TicTacToyLocal).
+- [Calculator App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/Calculator/).
+- [Pokémon Game App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/PockemonAndroid).
+- [Zoo App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/ZooApp/).
+- [Restaurants App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/FoodApp).
+- [Find Sunrise time App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/GetSunSet/).
+- [My Notes App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/NoteApp/).
+- [Tic Tac Toe using Firebase App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/TicTacToy%20Game/TicTacToyOnline/TicTacToyLocal).
+- [Facebook App using Firebase](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/TwitterDemo/).
+- [MediaPlayer App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/MediaPlayer/).
+- [Alaram App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/AlarmManager/).
+- [Notification Channel App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/NotificationChannelsApp).
+- [Light sensor App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/sensors/light).
+- [Nimbuzz vibrate](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/sensors/numbizz/).
+- [Find My Phone App](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/FindMyPhone).
+- [Twitter App using Php + MySQL](https://github.com/hussien89aa/KotlinUdemy/tree/master/Android/TwitterWebService).
+
 
 ## Course Description
 
@@ -9,4 +29,3 @@ This course for anyone  who want to be Kotlin programmer from scratch, We will  
 
 
 ![main](http://attach.alruabye.net/kotlin/kotlin.jpg)
-
